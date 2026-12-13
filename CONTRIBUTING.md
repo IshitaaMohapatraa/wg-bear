@@ -50,3 +50,9 @@ We are committed to maintaining a welcoming, inclusive, and respectful environme
 We’re excited to collaborate with you and appreciate your support in advancing belonging, empowerment, allyship, and representation in open source cybersecurity!
 
 For any questions or additional guidance, contact us through Slack or during our working group meetings. Let's build a better, more inclusive cybersecurity community together!
+
+## Quick PR Checklist
+
+- Work on a dedicated branch rather than `main`.
+- Sign off every commit with `git commit -s` so the Developer Certificate of Origin (DCO) check passes.
+- Keep changes scoped to the issue or topic being addressed.
